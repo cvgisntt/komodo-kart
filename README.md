@@ -4,7 +4,7 @@ Game balapan gokart 3D dengan satwa Nusantara, gratis untuk Windows dan Android.
 
 Tempat ini hanya menyimpan berkas unduhan. Penjelasan game dan installer kecil ada di **https://cvgis.id/download/**.
 
-- **Windows:** [versi 1.7](https://github.com/cvgisntt/komodo-kart/releases/tag/v1.7)
+- **Windows:** [versi 1.7.1](https://github.com/cvgisntt/komodo-kart/releases/tag/v1.7.1)
 - **Android (APK):** [versi 1.5](https://github.com/cvgisntt/komodo-kart/releases/tag/android-1.5)
 
 ---
